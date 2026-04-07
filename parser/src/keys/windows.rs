@@ -398,6 +398,8 @@ impl OsCode {
             VK_F24 => Some(OsCode::KEY_F24),
             VK_HANGEUL => Some(OsCode::KEY_HANGEUL),
             VK_HANJA => Some(OsCode::KEY_HANJA),
+            VK_IME_ON => Some(OsCode::KEY_IME_ON),
+            VK_IME_OFF => Some(OsCode::KEY_IME_OFF),
             // KEY_252 is nonsensical, but just use it anyway. No idea what Linux OsCode this is.
             // As long as it's not an existing key and the mapping round-trips, this works fine.
             VK_OEM_8 => Some(OsCode::KEY_252),
@@ -1042,6 +1044,8 @@ impl OsCode {
             OsCode::KEY_F24 => VK_F24,
             OsCode::KEY_HANGEUL => VK_HANGEUL,
             OsCode::KEY_HANJA => VK_HANJA,
+            OsCode::KEY_IME_ON => VK_IME_ON,
+            OsCode::KEY_IME_OFF => VK_IME_OFF,
             OsCode::KEY_252 => VK_OEM_8,
             OsCode::KEY_102ND => VK_OEM_102,
             OsCode::KEY_PLAY => VK_PLAY,

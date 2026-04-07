@@ -330,6 +330,10 @@ pub fn str_to_oscode(s: &str) -> Option<OsCode> {
         "Lang1" | "kana" => OsCode::KEY_HANGEUL,
         #[cfg(any(target_os = "macos", target_os = "unknown"))]
         "Lang2" | "eisu" => OsCode::KEY_HANJA,
+        #[cfg(target_os = "windows")]
+        "Lang1" | "ImeOn" => OsCode::KEY_IME_ON,
+        #[cfg(target_os = "windows")]
+        "Lang2" | "ImeOff" => OsCode::KEY_IME_OFF,
 
         "IntlRo" | "ro" => OsCode::KEY_RO,
 
@@ -1151,8 +1155,8 @@ pub enum OsCode {
     MouseWheelLeft = 747,
     MouseWheelRight = 748,
 
-    KEY_749 = 749,
-    KEY_750 = 750,
+    KEY_IME_ON = 749,
+    KEY_IME_OFF = 750,
     KEY_751 = 751,
     KEY_752 = 752,
     KEY_753 = 753,
